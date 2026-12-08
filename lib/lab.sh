@@ -1,5 +1,5 @@
 # shellcheck shell=bash
-# Shared lab code: Proxmox network, VMs, snapshots, mock exams and grading (sourced by rhcsa-lab.sh).
+# Shared lab code: Proxmox network, VMs, snapshots, mock exams and grading (sourced by the lab script).
 #
 # The lab script sets LAB NET VNET DOMAIN NODES IMG_URL CLOUD_USER CLOUD_PASSWORD BUS VM_OPTS
 # and defines these hooks:

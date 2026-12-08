@@ -128,7 +128,7 @@ In the namespace `production`, the Deployment `web-server` runs nginx on port 80
 
 **16. StorageClass (4)**
 Create a StorageClass `fast-local` with the provisioner `rancher.io/local-path` and the
-binding mode `WaitForFirstConsumer`. It becomes the default StorageClass, and the only one.
+binding mode `WaitForFirstConsumer`. It becomes the only default StorageClass.
 
 **17. PersistentVolume (6)**
 The app `inventory` was deleted, but its data is still on the PersistentVolume `inventory-pv`.

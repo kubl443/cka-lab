@@ -13,7 +13,7 @@ run cp1 <<EOF
 install -d -o ubuntu -g ubuntu /opt/course /opt/course/5 /opt/course/6 /opt/course/7 /opt/course/13 /opt/course/17
 # the grader's probe pod (curl), always on worker1
 kubectl create namespace kubl-probe
-kubectl -n kubl-probe run probe --image=curlimages/curl:latest --restart=Never \
+kubectl -n kubl-probe run probe --image=curlimages/curl:8.23.0 --restart=Never \
   --overrides='{"spec":{"nodeSelector":{"kubernetes.io/hostname":"worker1"}}}' --command -- sh -c "while true; do sleep 3600; done"
 
 # task 5/6: cert-manager CRDs, without cert-manager itself
