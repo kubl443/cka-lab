@@ -15,7 +15,7 @@ NET="${NET:-10.79.0}"                 # lab network ${NET}.0/24, gateway ${NET}.
 VNET="${VNET:-kublck}"                # Proxmox SDN VNet (max. 8 characters)
 CP_MEM="${CP_MEM:-4096}"
 WORKER_MEM="${WORKER_MEM:-2048}"
-# One minor version below the current exam version, so the upgrade task is a real upgrade.
+# One minor version below the current exam version, leaving room for a cluster upgrade.
 K8S_VERSION="${K8S_VERSION:-1.36}"
 POD_CIDR="${POD_CIDR:-10.244.0.0/16}"   # must not overlap with your home network
 CALICO_VERSION="${CALICO_VERSION:-v3.33.1}"
